@@ -1,0 +1,65 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 560 400" width="560" height="400" role="img" aria-label="Students learning with EduQuest">
+  <defs>
+    <linearGradient id="cardBlue" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#3B82F6"/>
+      <stop offset="100%" stop-color="#7C3AED"/>
+    </linearGradient>
+    <linearGradient id="softGlow" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#EEF2FF"/>
+      <stop offset="100%" stop-color="#F5F3FF"/>
+    </linearGradient>
+  </defs>
+  <!-- Background decorative blobs -->
+  <circle cx="280" cy="200" r="175" fill="rgba(255,255,255,0.12)"/>
+  <circle cx="435" cy="95" r="42" fill="rgba(253,224,71,0.28)"/>
+  <circle cx="110" cy="300" r="55" fill="rgba(196,181,253,0.25)"/>
+
+  <!-- Main dashboard preview card -->
+  <rect x="65" y="65" width="430" height="270" rx="22" fill="#FFFFFF"/>
+  <rect x="65" y="65" width="430" height="50" rx="22" fill="url(#softGlow)"/>
+  <circle cx="95" cy="90" r="7" fill="#EF4444"/>
+  <circle cx="118" cy="90" r="7" fill="#F59E0B"/>
+  <circle cx="141" cy="90" r="7" fill="#10B981"/>
+  <rect x="200" y="81" width="160" height="18" rx="9" fill="#DBEAFE"/>
+
+  <!-- Left stats card -->
+  <rect x="92" y="135" width="175" height="90" rx="16" fill="url(#cardBlue)"/>
+  <text x="112" y="167" font-family="Arial, sans-serif" font-size="13" fill="#E0E7FF">Level 5 Explorer</text>
+  <text x="112" y="200" font-family="Arial, sans-serif" font-weight="bold" font-size="28" fill="#FFFFFF">740 XP</text>
+
+  <!-- Right mini chart card -->
+  <rect x="285" y="135" width="182" height="90" rx="16" fill="#F8FAFC" stroke="#E2E8F0"/>
+  <text x="305" y="160" font-family="Arial, sans-serif" font-size="12" font-weight="bold" fill="#334155">Weekly Progress</text>
+  <rect x="305" y="190" width="16" height="22" rx="4" fill="#BFDBFE"/>
+  <rect x="329" y="178" width="16" height="34" rx="4" fill="#60A5FA"/>
+  <rect x="353" y="170" width="16" height="42" rx="4" fill="#2563EB"/>
+  <rect x="377" y="182" width="16" height="30" rx="4" fill="#A78BFA"/>
+  <rect x="401" y="165" width="16" height="47" rx="4" fill="#7C3AED"/>
+  <rect x="425" y="174" width="16" height="38" rx="4" fill="#4F46E5"/>
+
+  <!-- Subject progress rows -->
+  <rect x="92" y="245" width="375" height="70" rx="14" fill="#F8FAFC" stroke="#E2E8F0"/>
+  <circle cx="122" cy="280" r="18" fill="#DBEAFE"/>
+  <text x="115" y="286" font-family="Arial, sans-serif" font-size="16" font-weight="bold" fill="#2563EB">π</text>
+  <rect x="154" y="264" width="110" height="10" rx="5" fill="#CBD5E1"/>
+  <rect x="154" y="284" width="230" height="10" rx="5" fill="#E2E8F0"/>
+  <rect x="154" y="284" width="180" height="10" rx="5" fill="url(#cardBlue)"/>
+  <text x="402" y="294" font-family="Arial, sans-serif" font-size="13" font-weight="bold" fill="#4F46E5">78%</text>
+
+  <!-- Floating trophy badge -->
+  <g transform="translate(430, 32)">
+    <rect width="92" height="54" rx="14" fill="#FFFFFF" stroke="#E2E8F0"/>
+    <circle cx="26" cy="27" r="15" fill="#FEF3C7"/>
+    <text x="19" y="33" font-size="16">🏆</text>
+    <text x="47" y="24" font-family="Arial, sans-serif" font-size="10" fill="#64748B">Badge</text>
+    <text x="47" y="38" font-family="Arial, sans-serif" font-size="11" font-weight="bold" fill="#0F172A">Star!</text>
+  </g>
+
+  <!-- Floating quiz check pill -->
+  <g transform="translate(26, 222)">
+    <rect width="116" height="44" rx="12" fill="#FFFFFF" stroke="#E2E8F0"/>
+    <circle cx="22" cy="22" r="12" fill="#DCFCE7"/>
+    <text x="16" y="27" font-family="Arial, sans-serif" font-size="14" font-weight="bold" fill="#16A34A">✓</text>
+    <text x="42" y="27" font-family="Arial, sans-serif" font-size="12" font-weight="bold" fill="#0F172A">Quiz 6/6</text>
+  </g>
+</svg>

@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Leaderboard — EduQuest</title>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=Noto+Sans+Tamil:wght@400;600;700&display=swap" rel="stylesheet">
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.css" rel="stylesheet">
+    <link href="css/styles.css" rel="stylesheet">
+</head>
+<body>
+    <div id="eqNavbar"></div>
+    <main id="mainContent">
+        <section class="eq-page-header">
+            <div class="container">
+                <h1 class="h2 fw-bold mb-1"><i class="bi bi-trophy-fill text-warning me-2"></i>Student Leaderboard</h1>
+                <p>Top learners ranked by total XP points earned from lessons, quizzes, and achievement badges.</p>
+            </div>
+        </section>
+
+        <div class="container pb-5">
+            <!-- Top 3 Podium -->
+            <div id="podiumGrid" class="row g-3 mb-4"></div>
+
+            <div class="eq-card p-4">
+                <div class="d-flex flex-wrap justify-content-between align-items-center gap-2 mb-3">
+                    <h2 class="h5 fw-bold mb-0">Full Rankings</h2>
+                    <input type="search" id="lbSearch" class="form-control form-control-sm" style="max-width:280px;" placeholder="Search student or district..." aria-label="Search leaderboard">
+                </div>
+                <div class="table-responsive">
+                    <table class="table eq-table align-middle mb-0">
+                        <thead>
+                            <tr>
+                                <th>Rank</th>
+                                <th>Student</th>
+                                <th>Grade</th>
+                                <th>District</th>
+                                <th class="sortable" data-sort="completedLessons">Lessons <i class="bi bi-arrow-down-up"></i></th>
+                                <th class="sortable" data-sort="badgesCount">Badges <i class="bi bi-arrow-down-up"></i></th>
+                                <th class="sortable" data-sort="currentLevel">Level <i class="bi bi-arrow-down-up"></i></th>
+                                <th class="sortable" data-sort="totalPoints">Total Points <i class="bi bi-arrow-down-up"></i></th>
+                            </tr>
+                        </thead>
+                        <tbody id="lbTableBody"></tbody>
+                    </table>
+                </div>
+                <div id="lbPagination" class="mt-3"></div>
+            </div>
+        </div>
+    </main>
+    <div id="eqFooter"></div>
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+    <script src="js/config.js"></script>
+    <script src="js/i18n.js"></script>
+    <script src="js/api.js"></script>
+    <script src="js/ui.js"></script>
+    <script src="js/leaderboard.js"></script>
+</body>
+</html>

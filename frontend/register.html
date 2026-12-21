@@ -1,0 +1,128 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Register — EduQuest</title>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=Noto+Sans+Tamil:wght@400;600;700&display=swap" rel="stylesheet">
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.css" rel="stylesheet">
+    <link href="css/styles.css" rel="stylesheet">
+</head>
+<body>
+    <div id="eqNavbar"></div>
+
+    <main id="mainContent" class="auth-wrapper">
+        <div class="container">
+            <div class="row justify-content-center">
+                <div class="col-lg-10 col-xl-9">
+                    <div class="auth-card row g-0">
+                        <div class="col-md-4 auth-side d-none d-md-flex">
+                            <img src="images/logo.svg" alt="EduQuest" width="52" height="52" class="mb-3">
+                            <h1 class="h3 fw-bold mb-2">Start Your Quest</h1>
+                            <p class="opacity-75 small mb-4">Join rural students and educators learning together in English and Tamil.</p>
+                            <div class="small bg-white bg-opacity-10 rounded-3 p-3">
+                                <div class="fw-bold mb-1">Password requirements</div>
+                                <ul class="mb-0 ps-3 opacity-90">
+                                    <li>At least 8 characters</li>
+                                    <li>1 uppercase letter</li>
+                                    <li>1 lowercase letter</li>
+                                    <li>1 number</li>
+                                </ul>
+                            </div>
+                        </div>
+                        <div class="col-md-8 p-4 p-lg-5">
+                            <h2 class="fw-bold mb-1" data-i18n="register_title">Join EduQuest Today</h2>
+                            <p class="text-secondary small mb-4" data-i18n="register_sub">Create your free Student or Teacher account.</p>
+
+                            <div id="regAlert" class="alert alert-danger d-none" role="alert"></div>
+
+                            <form id="registerForm" novalidate>
+                                <div class="row g-3">
+                                    <div class="col-12">
+                                        <span class="form-label fw-semibold d-block">Select Account Role</span>
+                                        <div class="btn-group w-100" role="group" aria-label="User role selection">
+                                            <input type="radio" class="btn-check" name="role" id="roleStudent" value="STUDENT" checked>
+                                            <label class="btn btn-outline-primary fw-semibold py-2" for="roleStudent"><i class="bi bi-mortarboard me-1"></i>Student</label>
+                                            <input type="radio" class="btn-check" name="role" id="roleTeacher" value="TEACHER">
+                                            <label class="btn btn-outline-primary fw-semibold py-2" for="roleTeacher"><i class="bi bi-person-workspace me-1"></i>Teacher</label>
+                                        </div>
+                                    </div>
+                                    <div class="col-md-6">
+                                        <label for="regName" class="form-label fw-semibold">Full Name</label>
+                                        <input type="text" class="form-control" id="regName" required minlength="2" placeholder="e.g., Kavitha Raman">
+                                    </div>
+                                    <div class="col-md-6">
+                                        <label for="regEmail" class="form-label fw-semibold">Email Address</label>
+                                        <input type="email" class="form-control" id="regEmail" required placeholder="you@example.com">
+                                    </div>
+                                    <div class="col-md-6">
+                                        <label for="regPhone" class="form-label fw-semibold">Phone Number <span class="text-secondary fw-normal">(optional)</span></label>
+                                        <input type="tel" class="form-control" id="regPhone" placeholder="9876543210">
+                                    </div>
+                                    <div class="col-md-6" id="studentGradeCol">
+                                        <label for="regGrade" class="form-label fw-semibold">Grade Level</label>
+                                        <select id="regGrade" class="form-select">
+                                            <option value="Grade 6">Grade 6</option>
+                                            <option value="Grade 7">Grade 7</option>
+                                            <option value="Grade 8" selected>Grade 8</option>
+                                            <option value="Grade 9">Grade 9</option>
+                                            <option value="Grade 10">Grade 10</option>
+                                            <option value="Grade 11">Grade 11</option>
+                                            <option value="Grade 12">Grade 12</option>
+                                        </select>
+                                    </div>
+                                    <div class="col-md-6" id="studentDistrictCol">
+                                        <label for="regDistrict" class="form-label fw-semibold">Village / District</label>
+                                        <input type="text" class="form-control" id="regDistrict" placeholder="e.g., Madurai District">
+                                    </div>
+                                    <div class="col-md-6 d-none" id="teacherDeptCol">
+                                        <label for="regDept" class="form-label fw-semibold">Department</label>
+                                        <input type="text" class="form-control" id="regDept" placeholder="e.g., Mathematics">
+                                    </div>
+                                    <div class="col-md-6 d-none" id="teacherQualCol">
+                                        <label for="regQual" class="form-label fw-semibold">Qualification</label>
+                                        <input type="text" class="form-control" id="regQual" placeholder="e.g., M.Sc., B.Ed.">
+                                    </div>
+                                    <div class="col-md-6">
+                                        <label for="regLang" class="form-label fw-semibold">Preferred Language</label>
+                                        <select id="regLang" class="form-select">
+                                            <option value="en">English</option>
+                                            <option value="ta">தமிழ் (Tamil)</option>
+                                        </select>
+                                    </div>
+                                    <div class="col-md-6">
+                                        <label for="regPassword" class="form-label fw-semibold">Password</label>
+                                        <input type="password" class="form-control" id="regPassword" required minlength="8" autocomplete="new-password" placeholder="Create strong password">
+                                    </div>
+                                    <div class="col-md-6">
+                                        <label for="regConfirm" class="form-label fw-semibold">Confirm Password</label>
+                                        <input type="password" class="form-control" id="regConfirm" required minlength="8" autocomplete="new-password" placeholder="Repeat password">
+                                    </div>
+                                </div>
+
+                                <button type="submit" id="regSubmitBtn" class="btn btn-eq-primary w-100 btn-lg mt-4">
+                                    <i class="bi bi-person-plus-fill me-2"></i><span data-i18n="btn_register">Create Account</span>
+                                </button>
+                            </form>
+
+                            <p class="text-center text-secondary small mt-3 mb-0">
+                                Already registered? <a href="login.html" class="fw-semibold text-primary">Login here</a>
+                            </p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </main>
+
+    <div id="eqFooter"></div>
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+    <script src="js/config.js"></script>
+    <script src="js/i18n.js"></script>
+    <script src="js/api.js"></script>
+    <script src="js/ui.js"></script>
+    <script src="js/auth.js"></script>
+</body>
+</html>

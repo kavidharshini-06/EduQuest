@@ -1,0 +1,233 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>EduQuest — Learn, Play, Grow!</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=Noto+Sans+Tamil:wght@400;600;700&display=swap" rel="stylesheet">
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.css" rel="stylesheet">
+    <link href="css/styles.css" rel="stylesheet">
+</head>
+<body>
+    <div id="eqNavbar"></div>
+
+    <main id="mainContent">
+        <!-- Hero Section -->
+        <section class="eq-hero">
+            <div class="container position-relative" style="z-index:2;">
+                <div class="row align-items-center g-4">
+                    <div class="col-lg-6">
+                        <div class="eq-hero-badge">
+                            <i class="bi bi-stars text-warning"></i>
+                            <span data-i18n="hero_badge">Gamified Rural Education Platform</span>
+                        </div>
+                        <h1 class="mb-3" data-i18n="hero_title">Learn, Play, Grow with EduQuest!</h1>
+                        <p class="eq-hero-lead mb-4" data-i18n="hero_subtitle">
+                            Empowering rural students with bilingual lessons, interactive quizzes, achievement badges, and live progress tracking — designed for clarity on any screen.
+                        </p>
+                        <div class="d-flex flex-wrap gap-3">
+                            <a href="register.html" class="btn btn-light btn-lg fw-bold text-primary px-4 rounded-3 shadow-sm" data-i18n="hero_cta_start">Start Learning Free</a>
+                            <a href="subjects.html" class="btn btn-outline-light btn-lg fw-semibold px-4 rounded-3" data-i18n="hero_cta_courses">Explore Subjects</a>
+                        </div>
+                    </div>
+                    <div class="col-lg-6 text-center">
+                        <img src="images/hero-illustration.svg" alt="EduQuest interactive learning dashboard preview" class="img-fluid rounded-4" style="max-width:520px;">
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- About Section -->
+        <section id="about" class="py-5">
+            <div class="container">
+                <div class="row justify-content-center text-center mb-4">
+                    <div class="col-lg-8">
+                        <span class="badge rounded-pill theme-purple px-3 py-2 fw-semibold mb-2">English &amp; தமிழ்</span>
+                        <h2 class="fw-bold mb-3" data-i18n="section_about_title">About EduQuest</h2>
+                        <p class="text-secondary fs-5 mb-0" data-i18n="section_about_lead">
+                            EduQuest bridges the digital learning gap for rural students through simple, structured, game-inspired education in both English and Tamil.
+                        </p>
+                    </div>
+                </div>
+                <div class="row g-4 mt-1">
+                    <div class="col-md-4">
+                        <div class="eq-card p-4 h-100 text-center">
+                            <div class="eq-stat-icon theme-blue mx-auto mb-3"><i class="bi bi-lightbulb-fill"></i></div>
+                            <h3 class="h5 fw-bold">Simple &amp; Practical</h3>
+                            <p class="text-secondary small mb-0">Lessons use real-life examples from village life, agriculture, markets, and everyday science so concepts click immediately.</p>
+                        </div>
+                    </div>
+                    <div class="col-md-4">
+                        <div class="eq-card p-4 h-100 text-center">
+                            <div class="eq-stat-icon theme-purple mx-auto mb-3"><i class="bi bi-controller"></i></div>
+                            <h3 class="h5 fw-bold">Motivating Gamification</h3>
+                            <p class="text-secondary small mb-0">Every completed lesson and quiz awards XP points, streak bonuses, achievement badges, and live leaderboard recognition.</p>
+                        </div>
+                    </div>
+                    <div class="col-md-4">
+                        <div class="eq-card p-4 h-100 text-center">
+                            <div class="eq-stat-icon theme-teal mx-auto mb-3"><i class="bi bi-people-fill"></i></div>
+                            <h3 class="h5 fw-bold">Built for Teachers Too</h3>
+                            <p class="text-secondary small mb-0">Educators can add lessons, manage quizzes, and monitor student performance reports through a dedicated dashboard.</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Featured Subjects -->
+        <section id="courses" class="py-5 bg-white border-top border-bottom">
+            <div class="container">
+                <div class="d-flex flex-wrap justify-content-between align-items-end gap-3 mb-4">
+                    <div>
+                        <h2 class="fw-bold mb-1" data-i18n="section_subjects_title">Featured Subjects</h2>
+                        <p class="text-secondary mb-0" data-i18n="section_subjects_sub">Core school subjects crafted with practical rural-life examples and interactive quizzes.</p>
+                    </div>
+                    <a href="subjects.html" class="btn btn-eq-outline">View All Subjects <i class="bi bi-arrow-right ms-1"></i></a>
+                </div>
+                <div id="homeSubjectsGrid" class="row g-4">
+                    <div class="col-12 text-center py-4 text-secondary">Loading subjects...</div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Features Section -->
+        <section id="features" class="py-5">
+            <div class="container">
+                <div class="text-center mb-5">
+                    <h2 class="fw-bold mb-2" data-i18n="section_features_title">Why Students &amp; Teachers Love EduQuest</h2>
+                    <p class="text-secondary mb-0">Thoughtfully engineered for rural connectivity, clarity, and joyful progress.</p>
+                </div>
+                <div class="row g-4">
+                    <div class="col-md-6 col-lg-4">
+                        <div class="eq-card eq-card-hover p-4 h-100">
+                            <div class="eq-stat-icon theme-purple mb-3"><i class="bi bi-trophy-fill"></i></div>
+                            <h3 class="h5 fw-bold" data-i18n="feat1_title">Gamified Rewards</h3>
+                            <p class="text-secondary small mb-0" data-i18n="feat1_desc">Points, levels, streaks, and badges turn daily studying into an exciting quest.</p>
+                        </div>
+                    </div>
+                    <div class="col-md-6 col-lg-4">
+                        <div class="eq-card eq-card-hover p-4 h-100">
+                            <div class="eq-stat-icon theme-blue mb-3"><i class="bi bi-translate"></i></div>
+                            <h3 class="h5 fw-bold" data-i18n="feat2_title">Bilingual (EN / தமிழ்)</h3>
+                            <p class="text-secondary small mb-0" data-i18n="feat2_desc">Switch effortlessly between simple English and Tamil across the platform.</p>
+                        </div>
+                    </div>
+                    <div class="col-md-6 col-lg-4">
+                        <div class="eq-card eq-card-hover p-4 h-100">
+                            <div class="eq-stat-icon theme-emerald mb-3"><i class="bi bi-patch-check-fill"></i></div>
+                            <h3 class="h5 fw-bold" data-i18n="feat3_title">Instant Quiz Feedback</h3>
+                            <p class="text-secondary small mb-0" data-i18n="feat3_desc">Automatic evaluation with clear explanations helps students learn from mistakes.</p>
+                        </div>
+                    </div>
+                    <div class="col-md-6 col-lg-4">
+                        <div class="eq-card eq-card-hover p-4 h-100">
+                            <div class="eq-stat-icon theme-indigo mb-3"><i class="bi bi-bar-chart-line-fill"></i></div>
+                            <h3 class="h5 fw-bold" data-i18n="feat4_title">Teacher Analytics</h3>
+                            <p class="text-secondary small mb-0" data-i18n="feat4_desc">Educators manage lessons, quizzes, and track student progress reports in one place.</p>
+                        </div>
+                    </div>
+                    <div class="col-md-6 col-lg-4">
+                        <div class="eq-card eq-card-hover p-4 h-100">
+                            <div class="eq-stat-icon theme-teal mb-3"><i class="bi bi-phone-fill"></i></div>
+                            <h3 class="h5 fw-bold" data-i18n="feat5_title">Mobile &amp; Low-Bandwidth</h3>
+                            <p class="text-secondary small mb-0" data-i18n="feat5_desc">Clean lightweight pages load smoothly on phones, tablets, and rural connections.</p>
+                        </div>
+                    </div>
+                    <div class="col-md-6 col-lg-4">
+                        <div class="eq-card eq-card-hover p-4 h-100">
+                            <div class="eq-stat-icon theme-amber mb-3"><i class="bi bi-shield-lock-fill"></i></div>
+                            <h3 class="h5 fw-bold" data-i18n="feat6_title">Secure Role Access</h3>
+                            <p class="text-secondary small mb-0" data-i18n="feat6_desc">Protected dashboards powered by Spring Security and BCrypt password hashing.</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- How EduQuest Works -->
+        <section class="py-5 bg-white border-top border-bottom">
+            <div class="container">
+                <div class="text-center mb-5">
+                    <h2 class="fw-bold mb-2" data-i18n="section_how_title">How EduQuest Works</h2>
+                    <p class="text-secondary mb-0">Start your learning journey in four simple steps.</p>
+                </div>
+                <div class="row g-4">
+                    <div class="col-md-6 col-lg-3 text-center">
+                        <div class="p-3">
+                            <div class="step-num mx-auto">1</div>
+                            <h3 class="h5 fw-bold" data-i18n="step1_title">Create Your Account</h3>
+                            <p class="text-secondary small" data-i18n="step1_desc">Register as a Student or Teacher in under a minute using simple forms.</p>
+                        </div>
+                    </div>
+                    <div class="col-md-6 col-lg-3 text-center">
+                        <div class="p-3">
+                            <div class="step-num mx-auto">2</div>
+                            <h3 class="h5 fw-bold" data-i18n="step2_title">Explore Lessons</h3>
+                            <p class="text-secondary small" data-i18n="step2_desc">Read clear bilingual notes, mark completed lessons, and continue where you stopped.</p>
+                        </div>
+                    </div>
+                    <div class="col-md-6 col-lg-3 text-center">
+                        <div class="p-3">
+                            <div class="step-num mx-auto">3</div>
+                            <h3 class="h5 fw-bold" data-i18n="step3_title">Take Interactive Quizzes</h3>
+                            <p class="text-secondary small" data-i18n="step3_desc">Answer multiple-choice questions and receive instant scores with explanations.</p>
+                        </div>
+                    </div>
+                    <div class="col-md-6 col-lg-3 text-center">
+                        <div class="p-3">
+                            <div class="step-num mx-auto">4</div>
+                            <h3 class="h5 fw-bold" data-i18n="step4_title">Earn Badges &amp; Climb</h3>
+                            <p class="text-secondary small" data-i18n="step4_desc">Collect XP points, unlock achievement badges, and celebrate progress on the leaderboard.</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Student Success Statistics (Clearly labelled sample data from MySQL) -->
+        <section class="py-5">
+            <div class="container">
+                <div class="text-center mb-4">
+                    <span class="badge rounded-pill theme-blue px-3 py-2 fw-semibold mb-2">Sample Demonstration Data</span>
+                    <h2 class="fw-bold mb-2" data-i18n="section_stats_title">Student Success Snapshot</h2>
+                    <p class="text-secondary small mb-0" data-i18n="section_stats_note">Sample demonstration statistics loaded live from the EduQuest MySQL database.</p>
+                </div>
+                <div id="homeStatsGrid" class="row g-3 mt-1">
+                    <div class="col-6 col-lg-2"><div class="eq-stat-card text-center"><div class="eq-stat-value text-primary" id="statStudents">--</div><div class="eq-stat-label" data-i18n="stat_students">Active Students (Sample)</div></div></div>
+                    <div class="col-6 col-lg-2"><div class="eq-stat-card text-center"><div class="eq-stat-value" style="color:var(--eq-purple);" id="statTeachers">--</div><div class="eq-stat-label" data-i18n="stat_teachers">Educators (Sample)</div></div></div>
+                    <div class="col-6 col-lg-2"><div class="eq-stat-card text-center"><div class="eq-stat-value text-primary" id="statSubjects">--</div><div class="eq-stat-label" data-i18n="stat_subjects">Core Subjects</div></div></div>
+                    <div class="col-6 col-lg-2"><div class="eq-stat-card text-center"><div class="eq-stat-value" style="color:var(--eq-purple);" id="statLessons">--</div><div class="eq-stat-label" data-i18n="stat_lessons">Interactive Lessons</div></div></div>
+                    <div class="col-6 col-lg-2"><div class="eq-stat-card text-center"><div class="eq-stat-value text-success" id="statQuizzes">--</div><div class="eq-stat-label" data-i18n="stat_quizzes">Practice Quizzes</div></div></div>
+                    <div class="col-6 col-lg-2"><div class="eq-stat-card text-center"><div class="eq-stat-value text-warning" id="statAvgScore">--</div><div class="eq-stat-label" data-i18n="stat_avg_score">Avg. Quiz Score</div></div></div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Call to Action -->
+        <section class="pb-4">
+            <div class="container">
+                <div class="rounded-4 p-4 p-md-5 text-white text-center shadow" style="background: var(--eq-gradient);">
+                    <h2 class="fw-bold mb-2">Ready to Begin Your Learning Quest?</h2>
+                    <p class="mb-4 opacity-75">Join EduQuest today and turn every lesson into points, badges, and real confidence.</p>
+                    <div class="d-flex justify-content-center flex-wrap gap-3">
+                        <a href="register.html" class="btn btn-light btn-lg fw-bold text-primary px-4">Register Free</a>
+                        <a href="contact.html" class="btn btn-outline-light btn-lg fw-semibold px-4">Contact Our Team</a>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <div id="eqFooter"></div>
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+    <script src="js/config.js"></script>
+    <script src="js/i18n.js"></script>
+    <script src="js/api.js"></script>
+    <script src="js/ui.js"></script>
+    <script src="js/home.js"></script>
+</body>
+</html>

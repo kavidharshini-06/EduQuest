@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" width="64" height="64" role="img" aria-label="EduQuest Logo">
+  <defs>
+    <linearGradient id="eqGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#2563EB"/>
+      <stop offset="100%" stop-color="#7C3AED"/>
+    </linearGradient>
+  </defs>
+  <rect width="64" height="64" rx="16" fill="url(#eqGrad)"/>
+  <path d="M16 24L32 16L48 24L32 32L16 24Z" fill="#FFFFFF"/>
+  <path d="M22 28V39C22 42 26.5 45 32 45C37.5 45 42 42 42 39V28L32 33L22 28Z" fill="#E0E7FF"/>
+  <path d="M46 25V37" stroke="#FDE047" stroke-width="3" stroke-linecap="round"/>
+  <circle cx="46" cy="39" r="3" fill="#FDE047"/>
+  <path d="M32 49L34 53L38 53.5L35 56L35.8 60L32 58L28.2 60L29 56L26 53.5L30 53L32 49Z" fill="#FDE047"/>
+</svg>
