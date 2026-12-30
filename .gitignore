@@ -1,0 +1,4 @@
+*.lock.db
+*.mv.db
+*.db
+target/
